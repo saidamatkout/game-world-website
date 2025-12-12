@@ -1,0 +1,111 @@
+body {
+    font-family: sans-serif;
+    margin:0;
+    border:0;
+    height:80vh;
+}
+body::before{
+    content: '';
+    position: absolute;
+    inset: 0;
+    background-image: url(../img/log-in/bck.png) ;
+    background-size: cover;
+    /* background-repeat: no-repeat; */
+    filter:  brightness(0.5);
+    background-position-y: 30%;
+    z-index:-1000;
+}
+*{
+    font-family:sans-serif;
+    color:white;
+}
+h2{
+    font-size: 50px;
+    text-shadow: 3px 3px  #c7c6c6ad;
+}
+.exo{
+    text-decoration:underline;
+    text-transform:uppercase;
+}
+.container {
+    width: 600px;
+    height:550px;
+    margin: 100px auto;
+    padding: 40px;
+    background-image: url(../img/bcklogin1.png);
+    background-size: cover;
+    border-radius: 6px;
+    text-align: center;
+     filter: drop-shadow(0 0 10px rgba(20, 47, 167, 0.7));
+}
+
+.subtitle {
+    color:#ffffffc9;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.name {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 5px;
+    width:100%;
+}
+
+.name input {
+    border:none;
+    margin:2px;
+    width: 50%;
+    height:30px;
+    padding:10px;
+    outline:none;
+    font-size:18px;
+}
+.em-pwd input{
+    margin-bottom:5px;
+    padding:10px;
+    width:100%;
+    height:30px;
+}
+
+input[type="text"], input[type="email"], input[type="password"] {
+    width: 100%;
+    border: 1px solid #cccccc98;
+    border-radius: 4px;
+    margin-bottom: 15px;
+    background-color: #cccccc3a;
+    outline: none;
+    font-size:18px;
+}
+::placeholder{
+    color:#c7c6c6;
+}
+
+.box {
+    text-align: left;
+    font-size: 15px;
+    margin-bottom: 20px;
+    color: #555555d2;
+}
+
+.box a {
+    color:#1231e2;
+    text-decoration: none;
+    /* font-size:18px; */
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    background-color: #1231e2b7; 
+    color: white;
+    border: 3px ;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+button:hover {
+    background-color: rgba(255, 192, 203, 0.582);
+    border: 3px solid rgba(255, 192, 203, 0.534);
+}
